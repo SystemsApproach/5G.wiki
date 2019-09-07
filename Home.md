@@ -2,7 +2,7 @@ Welcome to the 5G wiki! For now, this is where we're keeping our TODO list.
 
 * Add citations and links.
 
-* Include a diagram of 5G'S NG-Core.
+* Identify 5G Requirements (especially impact of massive IoT).
 
 * Do a better job connecting the dots between the 5G scheduler and the SD-RAN control apps.
 
